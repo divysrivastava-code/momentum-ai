@@ -1,0 +1,28 @@
+{
+  "goal": "Learn foundational Python",
+  "start": "2027-01-01",
+  "days": 3,
+  "daily_minutes": 45,
+  "tasks": [
+    {
+      "title": "Read introduction",
+      "minutes": 20,
+      "kind": "reading",
+      "source_url": "https://docs.python.org/3/tutorial/"
+    },
+    {
+      "title": "Practise expressions",
+      "minutes": 25,
+      "kind": "practice"
+    },
+    {
+      "title": "Review concepts",
+      "minutes": 20,
+      "kind": "quiz"
+    }
+  ],
+  "status": "unconfirmed",
+  "attempts": 1,
+  "correct": 3,
+  "total": 5
+}
